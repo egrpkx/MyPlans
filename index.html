@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мои планы — виджет для Windows</title>
+<meta name="description" content="Задачи, цели и расходы на рабочем столе Windows. Доски хранятся на компьютере.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f3;color:#242126;font:17px/1.5 system-ui,sans-serif}main{max-width:1120px;padding:32px 5%;margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+a{color:inherit;text-underline-offset:4px}header b{font-size:21px}b i{font-size:28px;color:#ff0083;margin-right:8px}
+section{padding:10vh 0 7vh;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}h1{font-size:clamp(44px,5vw,71px);letter-spacing:-.052em;line-height:1.04;margin:0 0 24px}p{color:#5e5960;max-width:490px}
+.cta{display:inline-block;background:#ffca40;color:#241e10;padding:15px 25px;border-radius:14px;text-decoration:none;font-weight:700;margin:14px 0 8px}.cta:hover{background:#ffdb78}
+aside{padding:28px;background:linear-gradient(125deg,#d9e8ff,#ffe7f3,#fff0ce);border-radius:26px}
+.row{font-size:15px;margin-bottom:16px}.task{display:flex;gap:14px;align-items:center;border-radius:15px;background:#ffffffdf;padding:16px;margin:9px 0;font-weight:650}
+.task i{flex:none;display:grid;place-items:center;width:22px;height:22px;border:2px solid #d59a00;border-radius:7px;font-style:normal}.done i{background:#ffce40}.done{color:#615e62}small{display:block;color:#615e62;font-size:14px}.task small{color:#008e47}details{border-top:1px solid #dcd9d4;padding:18px 0}summary{font-weight:600;cursor:pointer}footer{margin-top:42px;font-size:14px}footer a{margin-left:14px}
+@media(max-width:780px){section{display:block;padding:60px 0 30px}aside{margin-top:32px;padding:16px}footer a{margin:0 14px 0 0}}
+</style>
+<main><header><b><i>✓</i>Мои планы</b><a href="https://github.com/egrpkx/MyPlans/releases">Все версии ↗</a></header>
+<section><div><h1>Планы прямо на рабочем столе</h1>
+<p>Собери цели на год и дела на сегодня. Перетаскивай карточки, отмечай сделанное и смотри, сколько осталось потратить.</p>
+<a class="cta" href="https://github.com/egrpkx/MyPlans/releases/latest/download/MyPlans-Setup.exe">↓ Скачать для Windows</a>
+<small>Windows 10 и 11 · Установщик EXE</small></div>
+<aside aria-label="Пример доски"><div class="row"><strong>Планы на лето</strong><span>Готово 2 из 4</span></div>
+<div class="task done"><i>✓</i><div>Записаться на керамику<small>3 500 ₽</small></div></div>
+<div class="task done"><i>✓</i><div>Разобрать фотографии</div></div>
+<div class="task"><i></i><div>Купить палатку<small>8 900 ₽</small></div></div>
+<div class="task"><i></i><div>Встретить рассвет у озера</div></div></aside></section>
+<details><summary>Где хранятся мои задачи?</summary><p>Доски и настройки хранятся в профиле Windows в папке %LOCALAPPDATA%&#92;MyPlansDesktop. Их можно скопировать для резервного хранения. Регистрация не нужна.</p></details>
+<details><summary>Как приходят обновления?</summary><p>При запуске и затем раз в сутки виджет запрашивает номер последнего релиза у GitHub. Данные досок не отправляются. Если доступна новая версия, рядом с настройками появится стрелка. Нажми её, открой скопированную ссылку и запусти MyPlans-Setup.exe из раздела Assets.</p></details>
+<footer><span>Дизайн и разработка · Владислав Егоров</span><span><a href="https://t.me/egrpk">Telegram</a><a href="https://www.twitch.tv/egrpk">Twitch</a><a href="https://github.com/egrpkx/MyPlans">GitHub</a></span></footer></main></html>
